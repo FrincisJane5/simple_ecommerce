@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JANEÉLÉGANCE | Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/JANEÉLÉGANCE.jpg" alt="JaneElegance Logo" class="logo">
+
+      <form class="search" action="products.html">
+  <label for="search-input">
+  <input type="text" name="q" placeholder="Search..." class="search-bar">
+  <button type="submit" class="search-button" aria-label="Search">&#128269;</button></label>
+</form>
+    <span class="cart-count" id="cartIcon">🛒 Cart: <strong id="cartCount">0</strong></span>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <h2 class="page-title">Our Elegant Collection</h2>
+  <div id="product-list"></div>
+
+  <section class="products">
+    <div class="product-card"
+      data-name="Elegant Dress"
+        data-price="2999.00"
+        data-description="A premium elegant dress perfect for formal events."
+        data-image="images/dress.jpg">
+
+      <img src="images/dress.jpg" alt="Product 1">
+      <h3>Elegant Dress</h3>
+      <p>&#8369;2,999.00</p>
+      <label class="button-row">
+  <button class="view-btn">View Details</button>
+<button class="cart-btn">Add to Cart</button>
+    </label>
+    </div>
+
+    <div class="product-card"
+
+        data-name="Elegant Handbag"
+        data-price="2599.00"
+        data-description="A luxurious handbag crafted with high-quality materials."
+        data-image="images/handbag.jpg">
+
+      <img src="images/handbag.jpg" alt="Product 2">
+      <h3>Elegant Handbag</h3>
+      <p>&#8369;2,599.00</p>
+     <label class="button-row">
+  <button class="view-btn">View Details</button>
+<button class="cart-btn">Add to Cart</button>
+    </label>
+    </div>
+
+
+    <div class="product-card"
+        data-name="Signature Perfume"
+        data-price="1599.00"
+        data-description="A captivating fragrance that defines elegance."
+        data-image="images/perfume.jpg">
+
+      <img src="images/perfume.jpg" alt="Product 3">
+      <h3>Signature Perfume </h3>
+      <p>&#8369;1,599.00</p>
+     <label class="button-row">
+  <button class="view-btn">View Details</button>
+<button class="cart-btn">Add to Cart</button>
+    </label>
+
+    </div>
+    <div class="product-card"
+        data-name="Classic Heels"
+        data-price="1899.00"
+        data-description="Stylish and comfortable heels for any occasion."
+        data-image="images/heels.jpg">
+
+      <img src="images/heels.jpg" alt="Product 4">
+      <h3>Classic Heels</h3>
+      <p>&#8369;1,899.00</p>
+      <label class="button-row">
+  <button class="view-btn">View Details</button>
+<button class="cart-btn">Add to Cart</button>
+    </label>
+
+    </div>
+    <div class="product-card"
+        data-name="Designer Shades"
+        data-price="999.00"
+        data-description="Trendy sunglasses to elevate your style."
+        data-image="images/sunglasses.jpg">
+
+      <img src="images/sunglasses.jpg" alt="Product 5">
+      <h3>Designer Shades</h3>
+      <p>&#8369;999.00</p>
+      <label class="button-row">
+  <button class="view-btn">View Details</button>
+<button class="cart-btn">Add to Cart</button>
+    </label>
+
+    </div>
+    <div class="product-card"
+        data-name="Gold Necklace"
+        data-price="1999.00"
+        data-description="An exquisite gold necklace to complement your elegance."
+        data-image="images/necklace.jpg">
+
+      <img src="images/necklace.jpg" alt="Product 6">
+      <h3>Gold Necklace</h3>
+      <p>&#8369;1,999.00</p>
+      <label class="button-row">
+  <button class="view-btn">View Details</button>
+<button class="cart-btn" >Add to Cart</button>
+    </label>
+
+   
+    </div>
+</div>
+  </section>
+  <footer>
+    <p>&#169; 2025 JANE ÉLÉGANCE — Elegance Defines Your Style &#169;</p>
+  </footer>
+</div>
+
+<div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-modal">✖</span>
+            <img id="modalImage" src="" alt="">
+            <h2 id="modalName"></h2>
+            <p id="modalDescription"></p>
+            <h3 id="modalPrice"></h3>
+            <button id="modalAddCartBtn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+      <span id="closeCart" class="close-cart">×</span>
+      <h2>Your Cart</h2>
+      <div id="cartItems" class="cart-items"></div>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
